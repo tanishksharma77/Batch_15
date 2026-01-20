@@ -18,3 +18,5 @@ def factorial(n):
     if n==1:
         return 1
     return n*fact(n-1)
+def today():
+    print("I am in your laptop")
